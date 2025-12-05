@@ -21,7 +21,7 @@
 
 | Dashboard View | Complaint Form |
 |:---:|:---:|
-| ![Dashboard](https://placehold.co/600x400/png?text=Dashboard+View) | ![Form](https://placehold.co/600x400/png?text=Complaint+Form) |
+| ![Dashboard](public/screenshots/dashboard.png) | ![Form](public/screenshots/form.png) |
 
 ## 🛠️ Tech Stack
 
