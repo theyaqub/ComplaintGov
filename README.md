@@ -19,9 +19,7 @@
 <!-- Add screenshots here -->
 *(Screenshots coming soon)*
 
-| Dashboard View | Complaint Form |
-|:---:|:---:|
-| ![Dashboard](public/screenshots/dashboard.png) | ![Form](public/screenshots/form.png) |
+ ![Form](public/screenshots/form.png) 
 
 ## 🛠️ Tech Stack
 
