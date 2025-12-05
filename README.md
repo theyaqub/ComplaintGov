@@ -7,7 +7,6 @@
 ## 🌟 Features
 
 - **📱 Public Complaint Submission**: Easy-to-use interface for citizens to submit complaints with descriptions and photos.
-- **🤖 AI-Powered Auto-Classification**: Automatically categorizes complaints (e.g., Pothole, Streetlight, Garbage) using AI, reducing manual triage.
 - **📍 Precise Location Capture**: Integrates with browser geolocation to pinpoint exact complaint locations.
 - **📷 Evidence Management**: Secure image uploads powered by Supabase Storage.
 - **🛡️ Admin Dashboard**: Comprehensive dashboard for officials to view, filter, and manage complaints.
